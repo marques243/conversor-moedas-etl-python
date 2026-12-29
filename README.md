@@ -1,6 +1,6 @@
 # conversor-moedas-etl-python
 
-Conversor de Câmbio & Pipeline ETL (Python)
+Conversor de Cambial & Pipeline ETL (Python)
 
 ## Sobre o Projeto
 
