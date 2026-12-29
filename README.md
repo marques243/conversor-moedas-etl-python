@@ -28,7 +28,7 @@ Faça o download deste repositório para a sua máquina local: git clone https:/
 Certifique-se de que tem a biblioteca requests instalada: pip install requests
 Execute o ficheiro principal no terminal:python conversorprojetofinal.py
 
-🧠 Desafios e Aprendizagens
+## Desafios e Aprendizagens
 
 Compreensão profunda de como consumir, extrair e manipular dicionários aninhados provenientes de uma resposta JSON de uma API REST.
 Modelação e implementação de uma base de dados SQLite através de código Python puro, garantindo a gravação estruturada da informação.
